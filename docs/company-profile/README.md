@@ -20,7 +20,7 @@ added (list below).
 2. About ContracTech: two divisions, one partner from design to maintenance, 30+ years of team experience, Kingdom-wide coverage
 3. Our purpose, and the slogan "Say it once." explained (approved 5 Nov 2026)
 4. Values: the four core values, each with a one-line explanation
-5. Our team: Eng. Turki AlTurki, Eng. Kamal Asif (30+ years in security, low-current and electrical systems), Eng. Mahmoud Rashad
+5. Our team: Eng. Turki AlTurki, Eng. Kamal Assi (30+ years in security, low-current and electrical systems), Eng. Mahmoud Rashad
 6. Our divisions: General Contracting and Technology Solutions
 7. General Contracting: four services
 8. Electrical works (low voltage): power and lighting, LV/ELV cabling, containment, earthing and lightning protection, distribution and control
@@ -35,7 +35,7 @@ added (list below).
 17. Selected projects: Swissôtel Living Jeddah, Umm Al-Qura University, Ministry of Media, JD Logistics and AJEX, each with its logo and scope of work
 18. Contact
 
-Slides 5 and 8–12 bring in Eng. Kamal Asif's services and experience (November 2026), reworded in ContracTech's brand. **Fire systems are not offered** (fire alarm, fire cabling, fire suppression, fire-alarm integration were all left out on the GM's instruction).
+Slides 5 and 8–12 bring in Eng. Kamal Assi's services and experience (November 2026), reworded in ContracTech's brand. **Fire systems are not offered** (fire alarm, fire cabling, fire suppression, fire-alarm integration were all left out on the GM's instruction).
 
 ## Compared with the GM's 7-slide version (November 2026)
 
@@ -86,7 +86,7 @@ English name of the division is now "Technology Solutions". What this version ad
 | 7 | Which government compliance requirements the systems meet (name the authority or approval); any manufacturer partner level, only if confirmed in writing | Slides 2, 9, 10 |
 | 8 | ~~Client logos~~ Done for the five clients on slide 17. Confirm each client has no objection before the deck goes into a tender. | Slide 17 |
 | 9 | Website (is there one at contractech.sa?) | Slide 18 |
-| 10 | ~~Eng. Kamal Asif's title and Arabic name~~ Done: confirmed 5 Nov 2026 | Slide 5 |
+| 10 | ~~Eng. Kamal Assi's title and Arabic name~~ Done: confirmed 5 Nov 2026 | Slide 5 |
 | 11 | ~~The construction lead with 10+ years~~ Done: Eng. Mahmoud, confirmed 5 Nov 2026 | Slide 5 |
 
 ## How to update

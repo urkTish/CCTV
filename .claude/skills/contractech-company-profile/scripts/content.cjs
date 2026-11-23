@@ -10,13 +10,13 @@
  *    November 2026), and the CCTV and renovation methods (from
  *    docs/about-the-portal-services.md). ContracTech is brand-neutral: it
  *    installs whichever camera brand the project specifies.
- *  - Confirmed (November 2026): Eng. Kamal Asif's low-current and electrical
+ *  - Confirmed (November 2026): Eng. Kamal Assi's low-current and electrical
  *    service list (the profile of his former company, reworded; fire alarm
  *    removed on the GM's instruction) and his 30+ years of experience.
  *  - Approved by the GM (5 November 2026): the purpose statement and the slogan
  *    "Say it once." (slide 3 and the cover).
- *  - Approved by the GM (5 November 2026): Eng. Kamal Asif's title and the
- *    Arabic spelling of his name (كمال آصف).
+ *  - Approved by the GM (5 November 2026): Eng. Kamal Assi's title and the
+ *    Arabic spelling of his name (كمال عاصي).
  *  - Projects: edit the five clients and scopes under `projects`; logos live in assets/clients/.
  */
 
@@ -60,7 +60,7 @@ const ar = {
     title: 'فريقنا',
     people: [
       { name: 'م. تركي التركي', role: 'المدير العام', desc: 'تطوير الأعمال والعلاقات مع العملاء، والتصميم الهندسي والعروض الفنية.' },
-      { name: 'م. كمال آصف', role: 'مسؤول أنظمة التيار الخفيف والأنظمة الكهربائية', desc: 'أكثر من 30 عاماً في الأنظمة الأمنية وأنظمة التيار الخفيف والأعمال الكهربائية للجهد المنخفض: تصميم وتوريد وتركيب واختبار وتشغيل.' },
+      { name: 'م. كمال عاصي', role: 'مسؤول أنظمة التيار الخفيف والأنظمة الكهربائية', desc: 'أكثر من 30 عاماً في الأنظمة الأمنية وأنظمة التيار الخفيف والأعمال الكهربائية للجهد المنخفض: تصميم وتوريد وتركيب واختبار وتشغيل.' },
       { name: 'م. محمود رشاد', role: 'مدير الإنشاءات', desc: 'أكثر من 10 أعوام في أعمال الإنشاء والترميم والصيانة في الموقع.' },
     ],
   },
@@ -239,7 +239,7 @@ const en = {
     title: 'Our Team',
     people: [
       { name: 'Eng. Turki AlTurki', role: 'General Manager', desc: 'Business development, client relationships, engineering design and proposals.' },
-      { name: 'Eng. Kamal Asif', role: 'Low-Current and Electrical Systems Lead', desc: 'More than 30 years in security, low-current (ELV) and low-voltage electrical systems: design, supply, installation, testing and commissioning.' },
+      { name: 'Eng. Kamal Assi', role: 'Low-Current and Electrical Systems Lead', desc: 'More than 30 years in security, low-current (ELV) and low-voltage electrical systems: design, supply, installation, testing and commissioning.' },
       { name: 'Eng. Mahmoud Rashad', role: 'Construction Manager', desc: 'More than 10 years in construction, renovation and maintenance works on site.' },
     ],
   },
@@ -384,13 +384,13 @@ const notes = {
   vision: 'Purpose statement and the slogan "Say it once." approved by the GM on 5 November 2026. The slogan stands alone on the cover; this slide is where it is explained.',
   values: 'The four values and their one-line explanations are from the GM\'s own profile (November 2026).',
   divisions: 'Photo frames: one contracting project photo and one CCTV installation photo (right-click > Change Picture).',
-  team: 'Eng. Kamal Asif\'s title and the Arabic spelling of his name were confirmed by the GM (5 Nov 2026). Years of experience as stated by the GM (November 2026). Keep a short CV for each person ready; clients and tenders ask for them. Eng. Mahmoud\'s 10+ years confirmed by the GM (5 Nov 2026).',
+  team: 'Eng. Kamal Assi\'s title and the Arabic spelling of his name were confirmed by the GM (5 Nov 2026). Years of experience as stated by the GM (November 2026). Keep a short CV for each person ready; clients and tenders ask for them. Eng. Mahmoud\'s 10+ years confirmed by the GM (5 Nov 2026).',
   contracting: 'Service descriptions are general on purpose. Add a named reference project per service when available.',
-  electrical: 'From Eng. Kamal Asif\'s service list (November 2026), reworded. Fire systems (alarm, cabling, suppression) are not offered.',
-  elv: 'From Eng. Kamal Asif\'s service list (November 2026), reworded. Fire alarm is not offered. Brand-neutral: ContracTech installs the brands the project specifies; claim no manufacturer partner level until confirmed in writing.',
-  security: 'From Eng. Kamal Asif\'s service list and the GM\'s own profile. Name the compliance requirements met (e.g. which authority) when a client asks.',
-  comms: 'From Eng. Kamal Asif\'s service list (November 2026). Relevant to hotels: IPTV with PMS link, PA and background music, telephony. Fire-alarm integration is not offered.',
-  networks: 'From Eng. Kamal Asif\'s service list (November 2026). Computer-room fire suppression is not offered.',
+  electrical: 'From Eng. Kamal Assi\'s service list (November 2026), reworded. Fire systems (alarm, cabling, suppression) are not offered.',
+  elv: 'From Eng. Kamal Assi\'s service list (November 2026), reworded. Fire alarm is not offered. Brand-neutral: ContracTech installs the brands the project specifies; claim no manufacturer partner level until confirmed in writing.',
+  security: 'From Eng. Kamal Assi\'s service list and the GM\'s own profile. Name the compliance requirements met (e.g. which authority) when a client asks.',
+  comms: 'From Eng. Kamal Assi\'s service list (November 2026). Relevant to hotels: IPTV with PMS link, PA and background music, telephony. Fire-alarm integration is not offered.',
+  networks: 'From Eng. Kamal Assi\'s service list (November 2026). Computer-room fire suppression is not offered.',
   cctv: 'Source: docs/about-the-portal-services.md, section 4. Every point is something the design portal does today.',
   renovation: 'Source: docs/about-the-portal-services.md, section 3.5. Say "illustrative visuals", never "photos of your finished home". Replace the before/after frames with a real job.',
   process: 'Seven steps, read right to left in Arabic.',

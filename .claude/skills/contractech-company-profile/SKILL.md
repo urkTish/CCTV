@@ -61,7 +61,7 @@ Never invent company facts. A profile goes to clients and tenders.
   2026, and `docs/about-the-portal-services.md`): the two divisions and their
   services (the GM's wording), Kingdom-wide coverage including remote areas, the
   four core values and their one-line explanations, both contacts with emails,
-  "systems that meet government compliance requirements", Eng. Kamal Asif's
+  "systems that meet government compliance requirements", Eng. Kamal Assi's
   low-current and low-voltage electrical services and his 30+ years of
   experience (from his former company's profile, reworded), the CCTV design method
   (IEC 62676-4, storage / NVR / PoE / TIA-568 cabling sizing, traceable numbers,
@@ -73,8 +73,8 @@ Never invent company facts. A profile goes to clients and tenders.
   and the slogan **"Say it once."** (قُلها مرةً واحدة.). The slogan stands alone
   on the cover; slide 3 explains it. Do not add "consider it done" or any
   second half.
-- **Approved by the GM (5 Nov 2026):** Eng. Kamal Asif's title ("Low-Current and
-  Electrical Systems Lead") and the Arabic spelling of his name (كمال آصف), and
+- **Approved by the GM (5 Nov 2026):** Eng. Kamal Assi's title ("Low-Current and
+  Electrical Systems Lead") and the Arabic spelling of his name (كمال عاصي), and
   Eng. Mahmoud Rashad's 10+ years in construction.
 - **Selected projects (the GM's list, 11 Nov 2026):** Swissôtel Living Jeddah (low-voltage
   electrical works), Umm Al-Qura University (low-voltage and low-current systems),
